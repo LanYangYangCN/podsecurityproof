@@ -1,0 +1,10 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "masked-sandbox-by-mode",
+  "enforce": {
+    "mode": "audit-warn"
+  },
+  "scope": {
+    "namespaces": "tenants"
+  }
+}

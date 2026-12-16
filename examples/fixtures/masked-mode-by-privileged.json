@@ -1,0 +1,8 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "masked-mode-by-privileged",
+  "enforce": {
+    "level": "privileged",
+    "mode": "audit-warn"
+  }
+}

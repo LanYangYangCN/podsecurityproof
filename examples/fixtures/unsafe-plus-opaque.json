@@ -1,0 +1,10 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "unsafe-plus-opaque",
+  "enforce": {
+    "level": "opaque"
+  },
+  "scope": {
+    "namespaces": "apps-only"
+  }
+}

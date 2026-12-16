@@ -1,0 +1,16 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "multi-bypass",
+  "enforce": {
+    "level": "baseline",
+    "version": "v1.33"
+  },
+  "scope": {
+    "namespaces": "tenants"
+  },
+  "exemptions": {
+    "usernames": [
+      "break-glass"
+    ]
+  }
+}

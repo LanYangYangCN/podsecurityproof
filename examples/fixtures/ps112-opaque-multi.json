@@ -1,0 +1,10 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "ps112-opaque-multi",
+  "enforce": {
+    "version": "opaque"
+  },
+  "exemptions": {
+    "runtimeClasses": "opaque"
+  }
+}

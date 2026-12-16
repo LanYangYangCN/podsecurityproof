@@ -1,0 +1,7 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "ps105-version-v1-22",
+  "enforce": {
+    "version": "v1.22"
+  }
+}

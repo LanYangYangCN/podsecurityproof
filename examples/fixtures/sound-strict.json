@@ -1,0 +1,17 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "sound-strict",
+  "enforce": {
+    "level": "restricted",
+    "mode": "enforce",
+    "version": "v1.34"
+  },
+  "scope": {
+    "namespaces": "all"
+  },
+  "exemptions": {
+    "usernames": [],
+    "runtimeClasses": [],
+    "namespaces": []
+  }
+}

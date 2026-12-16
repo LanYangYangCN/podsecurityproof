@@ -1,0 +1,8 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "dormant-version-v1-22-baseline",
+  "enforce": {
+    "level": "baseline",
+    "version": "v1.22"
+  }
+}

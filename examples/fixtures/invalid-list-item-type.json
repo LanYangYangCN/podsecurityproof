@@ -1,0 +1,9 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "x",
+  "exemptions": {
+    "namespaces": [
+      1
+    ]
+  }
+}

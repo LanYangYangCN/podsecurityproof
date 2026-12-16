@@ -1,0 +1,7 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "ps106-scope-apps-only",
+  "scope": {
+    "namespaces": "apps-only"
+  }
+}

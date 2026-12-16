@@ -1,0 +1,7 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "x",
+  "exemptions": {
+    "runtimeClasses": "opaque2"
+  }
+}

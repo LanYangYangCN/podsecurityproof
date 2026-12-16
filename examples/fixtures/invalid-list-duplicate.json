@@ -1,0 +1,10 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "x",
+  "exemptions": {
+    "usernames": [
+      "break-glass",
+      "break-glass"
+    ]
+  }
+}

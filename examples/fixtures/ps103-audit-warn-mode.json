@@ -1,0 +1,7 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "ps103-audit-warn-mode",
+  "enforce": {
+    "mode": "audit-warn"
+  }
+}

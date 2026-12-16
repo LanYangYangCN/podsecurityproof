@@ -1,0 +1,9 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "ps109-exempt-ci-runner",
+  "exemptions": {
+    "usernames": [
+      "system:serviceaccount:apps:ci-runner"
+    ]
+  }
+}

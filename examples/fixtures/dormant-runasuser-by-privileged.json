@@ -1,0 +1,8 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "dormant-runasuser-by-privileged",
+  "enforce": {
+    "level": "privileged",
+    "version": "v1.22"
+  }
+}

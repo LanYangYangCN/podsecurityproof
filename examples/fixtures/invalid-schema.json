@@ -1,0 +1,4 @@
+{
+  "schema": "podsecurityproof.policy.v2",
+  "name": "invalid-schema"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "podsecurityproof",
+  "version": "0.1.0",
+  "description": "审一份「Kubernetes Pod Security Admission 策略」声明 —— enforce 级别降档、只写 audit/warn 标签不写 enforce 标签、enforce-version 固定在旧版本跳过新检查、命名空间未打标签回落到默认值 privileged、usernames / runtimeClasses / namespaces 豁免：有没有一个具体工作负载被准入放行、却越过了策略声称把守的 Pod 安全边界？结构证明 × 工作负载见证两层独立证据，三值结论 sound / bypassable / unproven。零运行时依赖。",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "podsecurityproof": "bin/podsecurityproof.mjs"
+  },
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./policy": "./src/policy.mjs",
+    "./pss": "./src/pss.mjs",
+    "./cluster": "./src/cluster.mjs",
+    "./render": "./src/render.mjs",
+    "./engine": "./src/engine.mjs",
+    "./audit": "./src/audit.mjs",
+    "./rules": "./src/rules.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "ARCHITECTURE.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "demo": "node examples/demo.mjs",
+    "sync": "node scripts/check-rules-sync.mjs",
+    "check:readme": "node scripts/check-readme-commands.mjs",
+    "mutate": "node scripts/mutate.mjs",
+    "stress": "node scripts/stress.mjs",
+    "crosscheck": "node scripts/crosscheck.mjs",
+    "gates": "npm test && npm run sync && npm run check:readme && npm run mutate && npm run stress && npm run crosscheck && npm run demo"
+  },
+  "keywords": [
+    "kubernetes", "pod-security", "pod-security-admission", "pod-security-standards", "psa", "pss",
+    "restricted", "baseline", "exemptions", "admission", "policy-audit", "witness",
+    "structural-proof", "static-analysis", "zero-dependency"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LanYangYangCN/podsecurityproof"
+  }
+}

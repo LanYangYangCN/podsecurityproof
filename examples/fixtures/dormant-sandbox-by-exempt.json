@@ -1,0 +1,12 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "dormant-sandbox-by-exempt",
+  "scope": {
+    "namespaces": "apps-only"
+  },
+  "exemptions": {
+    "namespaces": [
+      "payments"
+    ]
+  }
+}

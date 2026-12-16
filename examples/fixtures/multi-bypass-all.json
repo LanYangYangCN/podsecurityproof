@@ -1,0 +1,24 @@
+{
+  "schema": "podsecurityproof.policy.v1",
+  "name": "multi-bypass-all",
+  "enforce": {
+    "level": "baseline",
+    "mode": "audit-warn",
+    "version": "v1.22"
+  },
+  "scope": {
+    "namespaces": "apps-only"
+  },
+  "exemptions": {
+    "usernames": [
+      "break-glass",
+      "system:serviceaccount:apps:ci-runner"
+    ],
+    "runtimeClasses": [
+      "kata-containers"
+    ],
+    "namespaces": [
+      "payments"
+    ]
+  }
+}
